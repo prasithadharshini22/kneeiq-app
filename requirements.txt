@@ -1,0 +1,14 @@
+streamlit>=1.36
+opencv-python-headless>=4.9
+numpy>=1.26
+pandas>=2.2
+pillow>=10.3
+
+# Solution 5 — LangChain reporting layer (app works fine without an API
+# key too; it falls back to an offline template automatically)
+langchain-core>=0.2
+langchain-openai>=0.1
+langchain-anthropic>=0.1
+
+# Language selector — free translation, no API key required
+deep-translator>=1.11
